@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Trained models can be large - they are recreated by running train.py
+models/
+
+# OS files
+.DS_Store
+Thumbs.db

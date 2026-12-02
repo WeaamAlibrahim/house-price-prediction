@@ -1,0 +1,20 @@
+{
+  "best_model": "Gradient Boosting (tuned)",
+  "test_rmse_usd": 43540,
+  "test_mae_usd": 28588,
+  "test_r2": 0.8566,
+  "best_params": {
+    "min_samples_leaf": 20,
+    "max_leaf_nodes": 63,
+    "max_iter": 600,
+    "learning_rate": 0.03,
+    "l2_regularization": 0.0
+  },
+  "top_features": {
+    "Latitude": 0.5317,
+    "Longitude": 0.4057,
+    "MedInc": 0.3989,
+    "DistToLA": 0.1475,
+    "DistToSF": 0.1419
+  }
+}

@@ -1,0 +1,6 @@
+Model,CV RMSE ($),Test RMSE ($),Test MAE ($),Test R2
+Gradient Boosting (tuned),44815,43540,28588,0.857
+Gradient Boosting,46065,44658,30038,0.849
+Random Forest,49101,47871,30791,0.827
+Linear Regression,65003,65580,47293,0.675
+Ridge Regression,65004,65576,47296,0.675
